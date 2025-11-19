@@ -65,7 +65,11 @@ const myAnimeList = (req, res) => {
 
 app.post('/myAnime', myAnimeList)
 
+app.get('/reading', (req, res) => {
+    const { everthing } = req.body;
+    res.send(`${everthing}`);
+});
+
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`)
 })
-
